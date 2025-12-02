@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face{
+    font-family: 'Poopins';
+    src: url('../assets/fontes/Poppins-Medium.ttf');
+}
+
+@font-face{
+    font-family: 'Mont-Regular';
+    src: url('../assets/fontes/Montserrat-Regular.ttf');
+}
+
+@font-face{
+    font-family: 'Raleway';
+    src: url('../assets/fontes/Raleway-Regular.ttf');
+}
+
+
+body
+{
+     font-family: 'Mont-Regular';
+}
+.line{
+    @apply overflow-hidden;
+}
+.word{
+    @apply translate-y-full;
+}
+.title{
+ font-family: 'Raleway';   
+}
